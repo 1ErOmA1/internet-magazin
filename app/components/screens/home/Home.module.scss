@@ -1,0 +1,14 @@
+.wrapper {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+
+	> a {
+		display: block;
+		width: 48%;
+
+		img {
+			border-radius: 0.6rem;
+		}
+	}
+}
